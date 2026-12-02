@@ -247,3 +247,16 @@
 .ems-note .r-80>div:has(>img){flex:0 1 180px;max-width:45%}
 .ems-note h1,.ems-note h2,.ems-note h3{scroll-margin-top:6rem}
 main:has(.ems-note)>.content-panel:first-child{display:none}
+/* Restore details that cannot be represented by a computed border shorthand. */
+.ems-note.ems-note table{border-collapse:collapse!important;border:1px solid #d9dfe3!important}
+.ems-note.ems-note table th,.ems-note.ems-note table td{border:1px solid #d9dfe3!important;padding:10px 12px!important;vertical-align:top}
+.ems-note.ems-note table th{background:#f3f5f7!important}
+.ems-note.ems-note [role="radio"],.ems-note.ems-note [role="checkbox"]{display:inline-flex!important;position:relative;flex:0 0 16px;width:16px;height:16px;min-width:16px;min-height:16px;padding:0!important;border:1px solid #687580!important;align-items:center!important;justify-content:center!important;background:#fff!important}
+.ems-note.ems-note [role="radio"]{border-radius:50%!important}
+.ems-note.ems-note [role="checkbox"]{border-radius:3px!important}
+.ems-note.ems-note [role="radio"][aria-checked="true"]::after{content:"";width:8px;height:8px;border-radius:50%;background:#16766a}
+.ems-note.ems-note [role="checkbox"][aria-checked="true"]{background:#16766a!important;color:#fff!important}
+.ems-note.ems-note .r-117,.ems-note.ems-note .r-118{width:10px;height:10px;flex:0 0 10px;border-radius:50%!important}
+.ems-note.ems-note [data-d-component="divider"]{height:1px;min-height:1px}
+.ems-note.ems-note ul>li{display:list-item!important;list-style-type:disc!important}
+.ems-note.ems-note ul>li::marker{color:#0d0d0d}
