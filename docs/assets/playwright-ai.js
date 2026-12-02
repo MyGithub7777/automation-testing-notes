@@ -30,13 +30,23 @@
     });
   });
   note.querySelectorAll('pre').forEach(pre => {
-    const button = document.createElement('button');
+    const block = pre.closest('[data-d-component="code_block"]');
+    const button = block?.querySelector('button[aria-label="Copy"]') || document.createElement('button');
+    const toolbar = document.createElement('div');
+    toolbar.className = 'code-toolbar';
+    const language = document.createElement('span');
+    language.textContent = block?.querySelector('.p-39')?.textContent.trim() || 'Code';
+    toolbar.append(language, button);
+    block?.querySelector('.p-38')?.remove();
+    if (block) block.prepend(toolbar);
+    else pre.before(toolbar);
+    button.classList.add('code-copy-button');
+    button.setAttribute('aria-label', 'Copy code');
     button.type = 'button'; button.textContent = 'Copy code';
     button.addEventListener('click', async () => {
       await navigator.clipboard.writeText(pre.textContent);
       button.textContent = 'Copied';
       setTimeout(() => { button.textContent = 'Copy code'; }, 1500);
     });
-    pre.parentElement.before(button);
   });
 })();

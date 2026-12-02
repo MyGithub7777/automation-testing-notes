@@ -50,6 +50,7 @@ shell = shell.replace(/<title>[\s\S]*?<\/title>/, `<title>${title} | Automation 
  .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${title}">`)
  .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${description}">`)
  .replace('/assets/roadmap.css', '/assets/playwright-ai.css')
+ .replace('</head>', '    <link rel="stylesheet" href="/assets/playwright-ai-layout.css">\n  </head>')
  .replace('</head>', '    <script defer src="/assets/playwright-ai.js"></script>\n  </head>');
 await mkdir(path.join(root, route), { recursive: true });
 await writeFile(path.join(root, route, 'index.html'), shell);
