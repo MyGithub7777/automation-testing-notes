@@ -53,6 +53,7 @@ shell = shell.replace(/<title>[\s\S]*?<\/title>/, `<title>${title} | Automation 
  .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${title}">`)
  .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${description}">`)
  .replace('/assets/session-3.css','/assets/ems.css')
+ .replace('<link rel="stylesheet" href="/assets/ems.css">', '<link rel="stylesheet" href="/assets/ems.css">\n    <link rel="stylesheet" href="/assets/ems-controls.css">\n    <script defer src="/assets/ems.js"></script>')
  .replace(/\s*<link rel="stylesheet" href="\/assets\/session-1.css">/,'')
  .replace(/\s*<script defer="" src="\/assets\/session-3.js"><\/script>/,'');
 const dir=path.join(root,'employee-management-system/software-requirements-specification');

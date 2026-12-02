@@ -1,0 +1,35 @@
+/* Imported form examples need their own visible control boundaries. */
+.ems-note.ems-note input:not([aria-hidden="true"]),
+.ems-note.ems-note textarea,
+.ems-note.ems-note [data-d-component="select"]>[role="button"],
+.ems-note.ems-note [data-d-component="date-picker"]>[role="button"]{
+  border:1px solid #87949f!important;border-radius:6px!important;
+  background:#fff!important;padding:10px 12px!important;min-height:44px;
+  width:100%;max-width:100%;box-sizing:border-box;
+}
+.ems-note.ems-note input[aria-hidden="true"]{display:none!important}
+.ems-note.ems-note input:disabled{background:#f1f4f6!important;color:#606d77!important;opacity:1}
+.ems-note.ems-note [data-d-component="select"],
+.ems-note.ems-note [data-d-component="date-picker"]{display:block!important;width:100%}
+.ems-note.ems-note [data-d-component="select"]>[role="button"],
+.ems-note.ems-note [data-d-component="date-picker"]>[role="button"]{display:flex!important;align-items:center!important;gap:8px!important}
+.ems-note.ems-note [data-d-component="button"]{border:1px solid #87949f!important;border-radius:6px!important;min-height:40px;padding:8px 14px!important}
+.ems-note.ems-note :is(input,textarea,button,[role="button"]):focus-visible{outline:2px solid #16766a;outline-offset:2px}
+.ems-note.ems-note [data-d-component="divider"]{padding:0!important;height:1px;min-height:1px}
+
+/* Priority tabs are full buttons, not the small radio circles used in forms. */
+.ems-note.ems-note [data-d-component="segmented-control"]{display:block!important;width:100%}
+.ems-note.ems-note [data-d-component="segmented-control"]>[role="radiogroup"]{display:flex!important;flex-wrap:wrap!important;gap:6px!important;padding:6px!important;background:#f1f4f6!important;border:1px solid #d9dfe3!important;border-radius:8px!important;width:fit-content;max-width:100%}
+.ems-note.ems-note [data-d-component="segmented-control"]>[role="radiogroup"]>div{display:none!important}
+.ems-note.ems-note [data-d-component="segmented-control-option"]{position:static;flex:0 0 auto;width:auto;height:auto;min-width:52px;min-height:40px;padding:8px 14px!important;border:1px solid transparent!important;border-radius:6px!important;background:transparent!important;cursor:pointer}
+.ems-note.ems-note [data-d-component="segmented-control-option"][aria-checked="true"]{background:#fff!important;border-color:#16766a!important;box-shadow:0 1px 3px #0002}
+.ems-note.ems-note [data-d-component="segmented-control-option"]::after{content:none!important}
+.ems-note.ems-note .ems-backlog-row{gap:12px!important;padding-block:10px!important;border-bottom:1px solid #e1e6e9!important}
+.ems-note.ems-note .ems-backlog-row>[data-has-label]{flex:1;min-width:0;align-items:flex-start!important}
+.ems-note.ems-note .ems-backlog-row>[data-d-component="spacer"]{display:none!important}
+.ems-note.ems-note .ems-backlog-row>p{margin-left:auto!important;flex-shrink:0;border:1px solid #d9dfe3!important;border-radius:4px!important;padding:2px 8px!important}
+.ems-note.ems-note [data-ems-filter-hidden]{display:none!important}
+.ems-note .ems-filter-status{font-size:14px;color:#52616b;margin:8px 0}
+.ems-note.ems-note .ems-backlog>[data-d-component="row"]:first-child{gap:12px!important;flex-wrap:wrap!important;justify-content:space-between!important}
+.ems-note.ems-note .ems-backlog>[data-d-component="row"]:first-child>[data-d-component="spacer"]{display:none!important}
+.ems-note.ems-note [data-d-component="segmented-control-option"] span{color:#182b29!important}
