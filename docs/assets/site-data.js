@@ -2,6 +2,7 @@
 window.DOC_SITE = {
   title: 'Automation Testing',
   subjects: [
+    { id: 'employee-management-system', title: 'Employee Management System' },
     { id: 'typescript', title: 'TypeScript' },
     { id: 'playwright', title: 'Playwright' },
     { id: 'pom', title: 'POM' },
@@ -9,6 +10,7 @@ window.DOC_SITE = {
     { id: 'bdd-framework', title: 'BDD Framework' },
   ],
   pages: [
+    { title: 'Software Requirements Specification (SRS)', url: '/employee-management-system/software-requirements-specification/', subject: 'employee-management-system', order: 1 },
     { title: 'Master Test Automation, Step by Step.', url: '/', subject: null },
     { title: 'Session 1: BDD, Cucumber & Gherkin', url: '/bdd-framework/session-1-bdd-cucumber-gherkin/', subject: 'bdd-framework', order: 1 },
     { title: 'Session 2: Playwright BDD Setup & Step Definitions', url: '/bdd-framework/session-2-playwright-bdd-setup/', subject: 'bdd-framework', order: 2 },

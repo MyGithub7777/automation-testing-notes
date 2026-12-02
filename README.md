@@ -71,6 +71,10 @@ The shared roadmap note is at `bdd-framework/ai-driven-automation-roadmap/index.
 
 This page deliberately does not load `session-1.css`: its `all: revert` reset clears the SVG `d` presentation property and hides icon and arrow paths. Preserve SVG path attributes and embedded SVG image sources exactly. The publishing script includes the new page automatically and excludes source captures.
 
+## Employee Management System SRS
+
+The Main navigation includes **Employee Management System → Software Requirements Specification (SRS)** at `employee-management-system/software-requirements-specification/index.html`. The full shared document, code example, and original SVG diagrams are preserved in `reference/ems-capture.json`; the local icon sprite is `images/ems-sprites.svg`. Presentation is isolated in `assets/ems.css`. Run `node scripts/import-ems.mjs` only to regenerate this import from its capture, then `npm run build:pages` to update publishing output.
+
 ## Update the GitHub Pages website
 
 After editing the HTML, CSS, or JavaScript, run `npm run build:pages`. This prepares the `docs/` publishing folder with repository-relative asset and navigation paths. Commit and push both the source edits and updated `docs/` to `main`. GitHub Pages automatically publishes `main` → `/docs`. Local development remains `npm start` on port 5181. No frontend framework or package installation is needed. Do not edit generated files in `docs/` directly.

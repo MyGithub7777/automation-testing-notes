@@ -3,6 +3,7 @@ node_modules/
 astro-project-backup/
 reference/*
 !reference/roadmap-capture.json
+!reference/ems-capture.json
 Teaching_Notes.md
 Teaching_notesv1.md
 template.png
