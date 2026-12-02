@@ -4,6 +4,7 @@ astro-project-backup/
 reference/*
 !reference/roadmap-capture.json
 !reference/ems-capture.json
+!reference/playwright-ai-result.json
 Teaching_Notes.md
 Teaching_notesv1.md
 template.png

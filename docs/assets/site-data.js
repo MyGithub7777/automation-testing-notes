@@ -10,6 +10,7 @@ window.DOC_SITE = {
     { id: 'bdd-framework', title: 'BDD Framework' },
   ],
   pages: [
+    { title: 'Playwright MCP and Playwright CLI Agent', url: '/playwright/mcp-and-cli-agent/', subject: 'playwright', order: 1 },
     { title: 'Software Requirements Specification (SRS)', url: '/employee-management-system/software-requirements-specification/', subject: 'employee-management-system', order: 1 },
     { title: 'Master Test Automation, Step by Step.', url: '/', subject: null },
     { title: 'Session 1: BDD, Cucumber & Gherkin', url: '/bdd-framework/session-1-bdd-cucumber-gherkin/', subject: 'bdd-framework', order: 1 },
