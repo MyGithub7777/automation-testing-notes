@@ -18,3 +18,25 @@ site-search dialog{width:min(40rem,calc(100% - 2rem));max-width:40rem}
 
 /* Preserve responsive placement of copy controls on all imported sessions. */
 .shared-snapshot.shared-snapshot [data-session-copy] { left: auto !important; right: 4px !important; }
+
+/* Keep the navigation toggle at the left edge of the header at every size. */
+[data-sidebar-toggle] .title-wrapper{display:flex;align-items:center;gap:.75rem}
+[data-sidebar-toggle] .sl-menu-button{display:inline-flex;position:static;flex-shrink:0;margin:0}
+[data-sidebar-toggle][data-has-sidebar] header.header{padding-inline-end:var(--sl-nav-pad-x)}
+@media (min-width:50rem){
+  html[data-sidebar-toggle][data-sidebar-collapsed]{--sl-content-inline-start:0rem}
+  [data-sidebar-collapsed] #starlight__sidebar{display:none}
+  [data-sidebar-collapsed] .main-pane .sl-container{max-width:100%;margin-inline:0}
+  [data-sidebar-collapsed] .roadmap-note{margin-inline:0!important}
+}
+
+/* Reserve a compact contents column instead of giving it unused reading space. */
+@media (min-width:72rem){
+  html[data-has-toc]{--documentation-toc-width:18rem}
+  [data-has-sidebar][data-has-toc] .main-pane{width:calc(100% - var(--documentation-toc-width))}
+  .right-sidebar-container{width:var(--documentation-toc-width);flex-shrink:0}
+  .right-sidebar{width:var(--documentation-toc-width)}
+  .right-sidebar-panel .sl-container{width:100%;max-width:100%}
+  .main-pane .sl-container{max-width:100%;margin-inline:0}
+  .shared-snapshot.roadmap-note{max-width:100%!important;margin-inline:0!important}
+}

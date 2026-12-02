@@ -43,7 +43,41 @@
       }
     }
   }
-  // The mobile menu uses the native HTML popover API.
+  // Share one left-hand menu control between the desktop sidebar and mobile popover.
+  const sidebar = document.getElementById('starlight__sidebar');
+  const menuButton = document.querySelector('.sl-menu-button');
+  const titleWrapper = document.querySelector('.title-wrapper');
+  if (sidebar && menuButton && titleWrapper) {
+    const desktop = matchMedia('(min-width: 50rem)');
+    let collapsed = false;
+    try { collapsed = localStorage.getItem('documentation-sidebar-collapsed') === 'true'; } catch {}
+    titleWrapper.prepend(menuButton);
+    document.documentElement.dataset.sidebarToggle = '';
+    menuButton.setAttribute('aria-controls', sidebar.id);
+    const syncSidebar = () => {
+      document.documentElement.toggleAttribute('data-sidebar-collapsed', desktop.matches && collapsed);
+      const expanded = desktop.matches ? !collapsed : sidebar.matches(':popover-open');
+      menuButton.setAttribute('aria-expanded', String(expanded));
+      menuButton.setAttribute('aria-label', expanded ? 'Hide sidebar' : 'Show sidebar');
+      // Desktop uses the document layout; mobile keeps native popover behavior.
+      if (desktop.matches) menuButton.removeAttribute('popovertarget');
+      else menuButton.setAttribute('popovertarget', sidebar.id);
+    };
+    menuButton.addEventListener('click', () => {
+      if (!desktop.matches) return;
+      collapsed = !collapsed;
+      try { localStorage.setItem('documentation-sidebar-collapsed', String(collapsed)); } catch {}
+      syncSidebar();
+    });
+    sidebar.addEventListener('toggle', syncSidebar);
+    desktop.addEventListener('change', () => {
+      if (sidebar.matches(':popover-open')) sidebar.hidePopover();
+      syncSidebar();
+    });
+    syncSidebar();
+  }
+
+  // Mobile navigation closes its native HTML popover after selecting a page.
   document.querySelectorAll('#starlight__sidebar a').forEach(link => link.addEventListener('click', () => {
     const sidebar = document.getElementById('starlight__sidebar');
     if (sidebar?.matches(':popover-open')) sidebar.hidePopover();

@@ -65,6 +65,12 @@ After formatting or editing an imported page, check the full page on desktop and
 Each new session keeps its own presentation and interaction files under `assets/session-2.*` or `assets/session-3.*`. Original source text and code-block records are in `reference/session-2.source.json` and `reference/session-3.source.json`. All three sessions are registered in `assets/site-data.js`. Published sessions are available through the BDD Framework sidebar. Page spacing follows the documented normal-whitespace rule, preserving literal whitespace inside code blocks.
 
 
+## AI-Driven Automation Roadmap
+
+The shared roadmap note is at `bdd-framework/ai-driven-automation-roadmap/index.html`, registered under BDD Framework. Its isolated presentation is in `assets/roadmap.css`; the original text, computed presentation, code, and embedded SVG image sources are preserved in `reference/roadmap-capture.json`. Run `node scripts/import-roadmap.mjs` only when regenerating this import from its capture; ordinary text edits can be made directly in the HTML.
+
+This page deliberately does not load `session-1.css`: its `all: revert` reset clears the SVG `d` presentation property and hides icon and arrow paths. Preserve SVG path attributes and embedded SVG image sources exactly. The publishing script includes the new page automatically and excludes source captures.
+
 ## Update the GitHub Pages website
 
 After editing the HTML, CSS, or JavaScript, run `npm run build:pages`. This prepares the `docs/` publishing folder with repository-relative asset and navigation paths. Commit and push both the source edits and updated `docs/` to `main`. GitHub Pages automatically publishes `main` → `/docs`. Local development remains `npm start` on port 5181. No frontend framework or package installation is needed. Do not edit generated files in `docs/` directly.

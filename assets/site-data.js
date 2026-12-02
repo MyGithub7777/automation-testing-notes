@@ -13,5 +13,6 @@ window.DOC_SITE = {
     { title: 'Session 1: BDD, Cucumber & Gherkin', url: '/bdd-framework/session-1-bdd-cucumber-gherkin/', subject: 'bdd-framework', order: 1 },
     { title: 'Session 2: Playwright BDD Setup & Step Definitions', url: '/bdd-framework/session-2-playwright-bdd-setup/', subject: 'bdd-framework', order: 2 },
     { title: 'Session 3: Advanced Playwright BDD Framework', url: '/bdd-framework/session-3-advanced-playwright-bdd/', subject: 'bdd-framework', order: 3 },
+    { title: 'AI-Driven Automation Roadmap', url: '/bdd-framework/ai-driven-automation-roadmap/', subject: 'bdd-framework', order: 4 },
   ],
 };

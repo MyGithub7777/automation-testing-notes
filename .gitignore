@@ -1,7 +1,8 @@
 node_modules/
 .DS_Store
 astro-project-backup/
-reference/
+reference/*
+!reference/roadmap-capture.json
 Teaching_Notes.md
 Teaching_notesv1.md
 template.png
