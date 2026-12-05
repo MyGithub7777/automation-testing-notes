@@ -2,6 +2,7 @@
 window.DOC_SITE = {
   title: 'Automation Testing',
   subjects: [
+    { id: 'ci-cd', title: 'CI/CD' },
     { id: 'employee-management-system', title: 'Employee Management System' },
     { id: 'typescript', title: 'TypeScript' },
     { id: 'playwright', title: 'Playwright' },
@@ -10,6 +11,7 @@ window.DOC_SITE = {
     { id: 'bdd-framework', title: 'BDD Framework' },
   ],
   pages: [
+    { title: 'CI/CD – Complete beginner’s guide', url: '/ci-cd/complete-beginners-guide/', subject: 'ci-cd', order: 1 },
     { title: 'Playwright MCP and Playwright CLI Agent', url: '/playwright/mcp-and-cli-agent/', subject: 'playwright', order: 1 },
     { title: 'Software Requirements Specification (SRS)', url: '/employee-management-system/software-requirements-specification/', subject: 'employee-management-system', order: 1 },
     { title: 'Master Test Automation, Step by Step.', url: '/', subject: null },

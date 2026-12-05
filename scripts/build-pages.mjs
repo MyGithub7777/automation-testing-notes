@@ -31,6 +31,6 @@ async function exportDirectory(relative) {
 }
 await mkdir(out, { recursive: true });
 for (const file of ['index.html', '404.html', 'favicon.svg']) await exportFile(file);
-for (const directory of ['assets', 'bdd-framework', 'playwright', 'employee-management-system', 'images']) await exportDirectory(directory);
+for (const directory of ['assets', 'bdd-framework', 'playwright', 'employee-management-system', 'ci-cd', 'images']) await exportDirectory(directory);
 await writeFile(path.join(out, '.nojekyll'), '');
 console.log('Prepared docs/ for https://mygithub7777.github.io/automation-testing-notes/');
