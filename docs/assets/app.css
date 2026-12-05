@@ -30,6 +30,16 @@ site-search dialog{width:min(40rem,calc(100% - 2rem));max-width:40rem}
   [data-sidebar-collapsed] .roadmap-note{margin-inline:0!important}
 }
 
+.note-image-zoom{cursor:zoom-in}
+.note-image-zoom:focus-visible{outline:3px solid #16766a;outline-offset:4px}
+html.note-image-open{overflow:hidden}
+dialog.note-image-viewer{position:fixed;inset:0;width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:56px 24px 24px;border:0;background:rgba(0,0,0,.86);box-sizing:border-box;cursor:zoom-out}
+dialog.note-image-viewer[open]{display:flex;align-items:center;justify-content:center}
+dialog.note-image-viewer::backdrop{background:transparent}
+dialog.note-image-viewer>img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;background:#fff;border-radius:4px}
+.note-image-viewer>.note-image-close{position:absolute;top:12px;right:16px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #fff;border-radius:50%;background:#222;color:#fff;font:32px/1 sans-serif;cursor:pointer}
+.note-image-close:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
 /* Reserve a compact contents column instead of giving it unused reading space. */
 @media (min-width:72rem){
   html[data-has-toc]{--documentation-toc-width:18rem}

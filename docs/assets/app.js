@@ -8,6 +8,52 @@
   const current = normalized(location.pathname);
   const pageIsHome = current === normalized(basePath);
 
+  // Keep the original note images in place and show their full source on demand.
+  const noteImages = [...document.querySelectorAll('main .shared-snapshot img')]
+    .filter(image => !image.closest('a, button'));
+  if (noteImages.length) {
+    const viewer = document.createElement('dialog');
+    viewer.className = 'note-image-viewer';
+    viewer.setAttribute('aria-label', 'Enlarged image');
+    const enlarged = document.createElement('img');
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'note-image-close';
+    close.setAttribute('aria-label', 'Close enlarged image');
+    close.textContent = '×';
+    viewer.append(enlarged, close);
+    document.body.append(viewer);
+    let trigger;
+    const openImage = image => {
+      trigger = image;
+      enlarged.src = image.currentSrc || image.src;
+      enlarged.alt = image.alt || 'Enlarged note image';
+      viewer.showModal();
+      document.documentElement.classList.add('note-image-open');
+      close.focus();
+    };
+    viewer.addEventListener('click', () => viewer.close());
+    viewer.addEventListener('close', () => {
+      document.documentElement.classList.remove('note-image-open');
+      enlarged.removeAttribute('src');
+      trigger?.focus({ preventScroll: true });
+    });
+    for (const image of noteImages) {
+      image.classList.add('note-image-zoom');
+      image.tabIndex = 0;
+      image.setAttribute('role', 'button');
+      image.setAttribute('aria-haspopup', 'dialog');
+      image.setAttribute('aria-label', `Enlarge image${image.alt ? ': ' + image.alt : ''}`);
+      image.addEventListener('click', () => openImage(image));
+      image.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openImage(image);
+        }
+      });
+    }
+  }
+
   // Shared subject navigation: site-data.js is the only registry to maintain.
   const topList = document.querySelector('.sidebar-content ul.top-level') || document.querySelector('.sidebar-content ul');
   if (topList) {
