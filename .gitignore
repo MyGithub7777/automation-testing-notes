@@ -12,3 +12,4 @@ template.png
 .env.*
 *.pem
 *.key
+!reference/jenkins-capture.json
