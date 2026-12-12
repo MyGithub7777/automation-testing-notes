@@ -62,7 +62,7 @@ After formatting or editing an imported page, check the full page on desktop and
 - Session 2: `bdd-framework/session-2-playwright-bdd-setup/index.html`.
 - Session 3: `bdd-framework/session-3-advanced-playwright-bdd/index.html`.
 
-Each new session keeps its own presentation and interaction files under `assets/session-2.*` or `assets/session-3.*`. Original source text and code-block records are in `reference/session-2.source.json` and `reference/session-3.source.json`. All three sessions are registered in `assets/site-data.js`. Published sessions are available through the BDD Framework sidebar. Page spacing follows the documented normal-whitespace rule, preserving literal whitespace inside code blocks.
+Each new session keeps its own presentation and interaction files under `assets/session-2.*` or `assets/session-3.*`. Original source text and code-block records are in `reference/session-2.source.json` and `reference/session-3.source.json`. All three sessions are registered in `assets/site-data.js`. Published sessions are available through the Cucumber sidebar; their existing URLs are preserved. Page spacing follows the documented normal-whitespace rule, preserving literal whitespace inside code blocks.
 
 
 ## AI-Driven Automation Roadmap

@@ -16,9 +16,9 @@ window.DOC_SITE = {
     { title: 'Playwright MCP and Playwright CLI Agent', url: '/playwright/mcp-and-cli-agent/', subject: 'playwright', order: 1 },
     { title: 'Software Requirements Specification (SRS)', url: '/employee-management-system/software-requirements-specification/', subject: 'employee-management-system', order: 1 },
     { title: 'Master Test Automation, Step by Step.', url: '/', subject: null },
-    { title: 'Session 1: BDD, Cucumber & Gherkin', url: '/bdd-framework/session-1-bdd-cucumber-gherkin/', subject: 'bdd-framework', order: 1 },
-    { title: 'Session 2: Playwright BDD Setup & Step Definitions', url: '/bdd-framework/session-2-playwright-bdd-setup/', subject: 'bdd-framework', order: 2 },
-    { title: 'Session 3: Advanced Playwright BDD Framework', url: '/bdd-framework/session-3-advanced-playwright-bdd/', subject: 'bdd-framework', order: 3 },
+    { title: 'Session 1: BDD, Cucumber & Gherkin', url: '/bdd-framework/session-1-bdd-cucumber-gherkin/', subject: 'cucumber', order: 1 },
+    { title: 'Session 2: Playwright BDD Setup & Step Definitions', url: '/bdd-framework/session-2-playwright-bdd-setup/', subject: 'cucumber', order: 2 },
+    { title: 'Session 3: Advanced Playwright BDD Framework', url: '/bdd-framework/session-3-advanced-playwright-bdd/', subject: 'cucumber', order: 3 },
     { title: 'AI-Driven Automation Roadmap', url: '/bdd-framework/ai-driven-automation-roadmap/', subject: 'bdd-framework', order: 4 },
   ],
 };
