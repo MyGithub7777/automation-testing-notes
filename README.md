@@ -75,6 +75,12 @@ This page deliberately does not load `session-1.css`: its `all: revert` reset cl
 
 The Main navigation includes **Employee Management System → Software Requirements Specification (SRS)** at `employee-management-system/software-requirements-specification/index.html`. The full shared document, code example, and original SVG diagrams are preserved in `reference/ems-capture.json`; the local icon sprite is `images/ems-sprites.svg`. Presentation is isolated in `assets/ems.css`. Run `node scripts/import-ems.mjs` only to regenerate this import from its capture, then `npm run build:pages` to update publishing output.
 
+## AI foundations
+
+The **AI** navigation section includes the complete shared **AI Foundations for QA — Generative AI (GenAI)** lesson at `ai/generative-ai-foundations/index.html`. All 15 topics, original diagrams and image sources, code, activities, quiz options, revision sheet, and next-topic preview are retained. The original capture and computed style records are in `reference/genai-capture.json`, excluded from hosting. Images retain their supplied URLs; embedded vector diagrams remain embedded.
+
+Presentation and classroom controls are isolated in `assets/genai.css` and `assets/genai.js`. `scripts/import-genai.mjs` imports the retained capture; review manual edits before rerunning it. The page is registered for navigation and search, linked from the homepage, and included in `npm run build:pages`.
+
 ## Update the GitHub Pages website
 
 After editing the HTML, CSS, or JavaScript, run `npm run build:pages`. This prepares the `docs/` publishing folder with repository-relative asset and navigation paths. Commit and push both the source edits and updated `docs/` to `main`. GitHub Pages automatically publishes `main` → `/docs`. Local development remains `npm start` on port 5181. No frontend framework or package installation is needed. Do not edit generated files in `docs/` directly.

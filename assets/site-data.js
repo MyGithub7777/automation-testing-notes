@@ -2,6 +2,7 @@
 window.DOC_SITE = {
   title: 'Automation Testing',
   subjects: [
+    { id: 'ai', title: 'AI' },
     { id: 'ci-cd', title: 'CI/CD' },
     { id: 'employee-management-system', title: 'Employee Management System' },
     { id: 'typescript', title: 'TypeScript' },
@@ -11,6 +12,7 @@ window.DOC_SITE = {
     { id: 'bdd-framework', title: 'BDD Framework' },
   ],
   pages: [
+    { title: 'AI Foundations for QA — Generative AI (GenAI)', url: '/ai/generative-ai-foundations/', subject: 'ai', order: 1 },
     { title: 'Jenkins – Complete notes from beginner to practical', url: '/ci-cd/jenkins-complete-notes/', subject: 'ci-cd', order: 2 },
     { title: 'CI/CD – Complete beginner’s guide', url: '/ci-cd/complete-beginners-guide/', subject: 'ci-cd', order: 1 },
     { title: 'Playwright MCP and Playwright CLI Agent', url: '/playwright/mcp-and-cli-agent/', subject: 'playwright', order: 1 },

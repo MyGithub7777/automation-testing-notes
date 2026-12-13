@@ -13,3 +13,4 @@ template.png
 *.pem
 *.key
 !reference/jenkins-capture.json
+!reference/genai-capture.json
