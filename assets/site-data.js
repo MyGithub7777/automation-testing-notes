@@ -22,5 +22,6 @@ window.DOC_SITE = {
     { title: 'Session 2: Playwright BDD Setup & Step Definitions', url: '/bdd-framework/session-2-playwright-bdd-setup/', subject: 'cucumber', order: 2 },
     { title: 'Session 3: Advanced Playwright BDD Framework', url: '/bdd-framework/session-3-advanced-playwright-bdd/', subject: 'cucumber', order: 3 },
     { title: 'AI-Driven Automation Roadmap', url: '/bdd-framework/ai-driven-automation-roadmap/', subject: 'bdd-framework', order: 4 },
+    { title: 'AI Driven Automation Workflow', url: '/bdd-framework/ai-driven-automation-workflow/', subject: 'bdd-framework', order: 5 },
   ],
 };
