@@ -17,3 +17,13 @@
 .roadmap-note .workflow-note code{color:inherit}
 .roadmap-note .workflow-note th,.roadmap-note .workflow-note td{color:#0d0d0d;border-color:#ddd}
 .roadmap-note .workflow-note p{margin-block:.75rem}
+.roadmap-note .workflow-note ul,.roadmap-note .workflow-note ol{padding-inline-start:1.5rem}
+.roadmap-note .workflow-note li{padding-inline-start:.15rem}
+.roadmap-note .workflow-note pre code{display:block;background:transparent;padding:0;border:0;border-radius:0;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;line-height:1.6}
+.roadmap-note .workflow-flow{margin:1.5rem 0;padding:1.25rem;background:#f5f9f8;border:1px solid #d4e5df;border-radius:12px}
+.roadmap-note .workflow-flow ol{display:flex;flex-direction:column;align-items:center;gap:1.6rem;list-style:none;margin:0;padding:0}
+.roadmap-note .workflow-flow li{position:relative;width:100%;max-width:32rem;box-sizing:border-box;padding:.8rem 1rem;border:1px solid #9abeb1;border-radius:8px;background:#fff;text-align:center;color:#163d30;font-size:1rem;line-height:1.5}
+.roadmap-note .workflow-flow li+li::before{content:'↓';position:absolute;left:calc(50% - .5rem);top:-1.65rem;width:1rem;height:1.6rem;font-size:1.3rem;line-height:1.6rem;color:#386b57}
+.roadmap-note .workflow-diagram-source{margin-block:1rem}
+.roadmap-note .workflow-diagram-source summary{cursor:pointer;font-weight:600}
+@media(max-width:49.99rem){.roadmap-note .workflow-note pre{padding:.75rem}.roadmap-note .workflow-flow{padding:.8rem}.roadmap-note .workflow-note th,.roadmap-note .workflow-note td{padding:.5rem}}
