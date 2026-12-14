@@ -8,3 +8,12 @@
 .workflow-note table{width:100%;border-collapse:collapse}
 .workflow-note th,.workflow-note td{padding:.6rem 1rem;border:1px solid var(--sl-color-gray-5);text-align:left}
 .workflow-note li>p{margin-block:.25rem}
+/* Markdown Roadmap 1 follows the original note's light presentation. */
+.roadmap-note .workflow-note{color:#0d0d0d;background:#fff;width:100%;font-family:inherit}
+.roadmap-note .workflow-note h1{font-size:1.75rem;line-height:1.3;margin-block:1.5rem 1rem}
+.roadmap-note .workflow-note h2{font-size:1.4rem;line-height:1.4;margin-block:1.75rem .75rem}
+.roadmap-note .workflow-note h3{font-size:1.15rem;line-height:1.4;margin-block:1.25rem .6rem}
+.roadmap-note .workflow-note pre{background:#f6f6f6;color:#0d0d0d;border-color:#ddd}
+.roadmap-note .workflow-note code{color:inherit}
+.roadmap-note .workflow-note th,.roadmap-note .workflow-note td{color:#0d0d0d;border-color:#ddd}
+.roadmap-note .workflow-note p{margin-block:.75rem}
