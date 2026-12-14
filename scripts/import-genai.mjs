@@ -1,5 +1,6 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
+import { removeRequestedPassages } from './genai-content.mjs';
 const root = path.resolve(import.meta.dirname, '..');
 const source = JSON.parse(await readFile(path.join(root, 'reference/genai-capture.json'), 'utf8'));
 if(source.html.includes('[Truncated]')) throw new Error('Incomplete capture');
@@ -21,6 +22,7 @@ let content=source.html.replace(/<!--[^]*?-->/g,'').replace(/<([a-z][\w:-]*)\b([
   return `<${name}${attrs} class="ai-${n}${n===0?' shared-snapshot genai-note':''}"${close}>`;
 });
 if(index!==source.styles.length) throw new Error(`Node mismatch ${index}/${source.styles.length}`);
+content = removeRequestedPassages(content);
 let shell=await readFile(path.join(root,'bdd-framework/session-3-advanced-playwright-bdd/index.html'),'utf8');
 const start=shell.indexOf('<section aria-label="DIL content"');
 const tags=/<\/?section\b[^>]*>/g;tags.lastIndex=start;let depth=0,end;
