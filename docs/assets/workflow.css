@@ -1,0 +1,10 @@
+/* Presentation for the supplied workflow Markdown, isolated from other notes. */
+.workflow-note{min-width:0;overflow-wrap:break-word;font-size:1rem;line-height:1.75}
+.workflow-note h1,.workflow-note h2,.workflow-note h3{scroll-margin-top:6rem}
+.workflow-note pre{max-width:100%;overflow:auto;padding:1rem;border:1px solid var(--sl-color-gray-5);border-radius:.5rem;background:var(--sl-color-bg-nav);white-space:pre}
+.workflow-note pre code{white-space:pre;font-size:.9rem}
+.workflow-note :not(pre)>code{overflow-wrap:anywhere}
+.workflow-note .workflow-table{max-width:100%;overflow:auto}
+.workflow-note table{width:100%;border-collapse:collapse}
+.workflow-note th,.workflow-note td{padding:.6rem 1rem;border:1px solid var(--sl-color-gray-5);text-align:left}
+.workflow-note li>p{margin-block:.25rem}
