@@ -27,3 +27,24 @@
 .roadmap-note .workflow-diagram-source{margin-block:1rem}
 .roadmap-note .workflow-diagram-source summary{cursor:pointer;font-weight:600}
 @media(max-width:49.99rem){.roadmap-note .workflow-note pre{padding:.75rem}.roadmap-note .workflow-flow{padding:.8rem}.roadmap-note .workflow-note th,.roadmap-note .workflow-note td{padding:.5rem}}
+/* Consistent block rhythm for Roadmap 1; preserve typography and code whitespace. */
+.roadmap-note .workflow-note{display:flow-root;padding-block:.5rem 1.5rem}
+.roadmap-note .workflow-note > *{margin-block:0}
+.roadmap-note .workflow-note > * + *{margin-block-start:1rem}
+.roadmap-note .workflow-note > h2{margin-block-start:2rem}
+.roadmap-note .workflow-note > h3{margin-block-start:1.75rem}
+.roadmap-note .workflow-note > h1 + h2{margin-block-start:1.5rem}
+.roadmap-note .workflow-note > :is(h2,h3) + *{margin-block-start:.75rem}
+.roadmap-note .workflow-note > hr{margin-block:2rem;border:0;border-top:1px solid #ddd}
+.roadmap-note .workflow-note > hr + h2{margin-block-start:0}
+.roadmap-note .workflow-note > :is(ul,ol){padding-inline-start:1.5rem}
+.roadmap-note .workflow-note > :is(ul,ol) li + li{margin-block-start:.5rem}
+.roadmap-note .workflow-note > :is(ul,ol) li > p{margin-block:0}
+.roadmap-note .workflow-note :is(th,td) > p{margin-block:0}
+.roadmap-note .workflow-note .workflow-flow{margin-block:1.25rem}
+.roadmap-note .workflow-note .workflow-diagram-source{margin-block:1rem 1.5rem}
+@media(max-width:49.99rem){
+  .roadmap-note .workflow-note > h2{margin-block-start:1.75rem}
+  .roadmap-note .workflow-note > h3{margin-block-start:1.5rem}
+  .roadmap-note .workflow-note > hr{margin-block:1.75rem}
+}
