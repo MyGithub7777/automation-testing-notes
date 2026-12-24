@@ -24,3 +24,7 @@
 .jenkins-playwright-note img{width:100%!important;max-width:100%!important;height:auto!important;object-fit:contain}
 .jenkins-playwright-note pre{white-space:pre!important;overflow-x:auto!important;max-width:100%!important}
 .jenkins-playwright-note pre *{white-space:pre!important}
+.jenkins-playwright-note.jenkins-playwright-note [data-message-content-controls] button{position:absolute!important;top:8px!important;right:12px!important;left:auto!important;width:32px!important;height:32px!important;padding:8px!important;z-index:1;cursor:pointer}
+.jenkins-playwright-note.jenkins-playwright-note [data-message-content-controls] button:hover{background:#e4e7e8!important}
+.jenkins-playwright-note.jenkins-playwright-note [data-message-content-controls] button:focus-visible{outline:2px solid #16766a;outline-offset:2px}
+.jenkins-playwright-note.jenkins-playwright-note [data-code-copy-state=copied]{color:#16766a!important;background:#e0f2ec!important}
