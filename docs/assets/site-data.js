@@ -2,6 +2,7 @@
 window.DOC_SITE = {
   title: 'Automation Testing',
   subjects: [
+    { id: 'prompt-engineering', title: 'Prompt Engineering' },
     { id: 'ai', title: 'AI' },
     { id: 'ci-cd', title: 'CI/CD' },
     { id: 'employee-management-system', title: 'Employee Management System' },
@@ -12,6 +13,10 @@ window.DOC_SITE = {
     { id: 'bdd-framework', title: 'BDD Framework' },
   ],
   pages: [
+    {"title":"Foundations and Course Roadmap","url":"/prompt-engineering/foundations-and-roadmap/","subject":"prompt-engineering","order":1},
+    {"title":"Types of Prompting Techniques","url":"/prompt-engineering/prompting-techniques/","subject":"prompt-engineering","order":2},
+    {"title":"System Prompts, Frameworks and Prompt Chaining","url":"/prompt-engineering/system-prompts-frameworks-and-chaining/","subject":"prompt-engineering","order":3},
+    {"title":"Mistakes, Safety and Practical Assessment","url":"/prompt-engineering/mistakes-safety-and-practice/","subject":"prompt-engineering","order":4},
     { title: 'Create a Jenkins Job for Playwright Automation', url: '/ci-cd/jenkins-playwright-automation/', subject: 'ci-cd', order: 3 },
     { title: 'Git & GitHub – Practical Workflow Notes', url: '/ci-cd/git-github-practical-workflow/', subject: 'ci-cd', order: 4 },
     { title: 'AI Foundations for QA — Generative AI (GenAI)', url: '/ai/generative-ai-foundations/', subject: 'ai', order: 1 },
