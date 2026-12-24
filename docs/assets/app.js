@@ -147,7 +147,8 @@
 
   // Build the table of contents from the editable HTML itself.
   const content = document.querySelector('.shared-snapshot') || document.querySelector('.sl-markdown-content');
-  const headings = content ? [...content.querySelectorAll(content.matches('.genai-note') ? ':scope > h1[id]:not(#_top), :scope > h2[id]' : content.matches('.ems-note') ? ':scope > h1[id]:not(#_top):not(#ems-heading-2), :scope > h2[id]' : 'h2[id]')] : [];
+  const headings = content ? [...content.querySelectorAll(content.matches('.jenkins-note') ? ':scope > h1[id]:not(#_top), :scope > h2[id]' : content.matches('.genai-note') ? ':scope > h1[id]:not(#_top), :scope > h2[id]' : content.matches('.ems-note') ? ':scope > h1[id]:not(#_top):not(#ems-heading-2), :scope > h2[id]' : 'h2[id]')] : [];
+  if (content?.matches('.jenkins-note')) { for (let i = headings.length - 1; i >= 0; i--) if (!/^\d+\.\s/.test(headings[i].textContent.trim())) headings.splice(i, 1); }
   const hostTitle = document.querySelector('main h1#_top');
   const firstTitle = document.querySelector('.shared-snapshot h1#_top') || hostTitle;
   const tocItems = [...(firstTitle ? [{ id: '_top', text: 'Overview', element: firstTitle }] : []), ...headings.map(el => ({ id: el.id, text: el.textContent, element: el }))];

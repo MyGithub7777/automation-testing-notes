@@ -24,6 +24,7 @@ const sectionStart=n=>removedHeadings.find(m=>m[0].replace(/<[^>]+>/g,'').starts
 const removeStart=sectionStart(12),removeEnd=sectionStart(17);
 if(removeStart===undefined||removeEnd<=removeStart)throw Error('Missing sections 12–16');
 content=content.slice(0,removeStart)+content.slice(removeEnd);
+content=content.replace(/(<h[123]\b[^>]*>\s*(?:<strong\b[^>]*>)?)(1[7-9]|2[01])(\.\s)/g,(_,prefix,n,dot)=>prefix+(Number(n)-5)+dot);
 const rules=source.styles.map((s,i)=>{
   s=s.replace(/grid-template-columns:((?:[\d.]+px\s*)+)(;|$)/g,(_,tracks,end)=>`grid-template-columns:repeat(${tracks.trim().split(/\s+/).length},minmax(0,1fr))${end}`);
   s=s.replace(/margin:([^;]*)/g,(_,v)=>'margin:'+v.replace(/-[\d.]+px/g,'0px'));
