@@ -1,0 +1,26 @@
+.jenkins-playwright-note [data-d-table-viewport],.jenkins-playwright-note [data-d-table-viewport]>div{width:100%!important;max-width:100%!important;min-width:0!important}
+.jenkins-playwright-note.jenkins-playwright-note table{width:100%!important;table-layout:auto!important}
+.jenkins-playwright-note.jenkins-playwright-note th,.jenkins-playwright-note.jenkins-playwright-note td{width:auto!important;white-space:normal!important}
+.jenkins-playwright-note [data-code-block]{width:100%;max-width:100%;overflow:hidden;border:1px solid #ddd;border-radius:12px}
+.jenkins-playwright-note [data-code-block-source]{overflow-x:auto!important;white-space:pre!important;padding:12px!important;display:block!important}
+.jenkins-playwright-note [data-code-block-source] *{white-space:pre!important;font-family:monospace!important}
+.jenkins-playwright-note [data-code-block-source].wrap,.jenkins-playwright-note [data-code-block-source].wrap *{white-space:pre-wrap!important;overflow-wrap:anywhere}
+.jenkins-playwright-note [role=checkbox]{width:18px;height:18px;border:1px solid #687580!important;flex:0 0 18px;border-radius:3px!important;cursor:pointer}
+.jenkins-playwright-note [role=checkbox][aria-checked=true]::after{content:'✓';color:#16766a}
+.jenkins-playwright-note [role=radio]{width:18px;height:18px;border:1px solid #687580!important;border-radius:50%!important;cursor:pointer}
+.jenkins-playwright-note [role=radio][aria-checked=true]{background:#16766a!important}
+.jenkins-playwright-note [aria-label="Scroll to bottom"]{display:none!important}
+.jenkins-playwright-note [data-d-component=slider]{max-width:100%}
+.jenkins-playwright-note [data-d-component=row]{max-width:100%}
+.jenkins-playwright-note [data-d-component=grid]{max-width:100%}
+.jenkins-playwright-note.jenkins-playwright-note [data-d-component=table]{margin-left:0!important;margin-right:0!important;width:100%!important;max-width:100%!important}
+.jenkins-playwright-note.jenkins-playwright-note [data-d-table-viewport]{padding-inline:0!important}
+.jenkins-playwright-note.jenkins-playwright-note [data-d-component=image] .r-11{display:none!important}
+
+.jenkins-playwright-note.jenkins-playwright-note [aria-hidden=true][style*="left: 0px"]{display:none!important}
+.jenkins-playwright-note [style*="--x-width"]{width:var(--x-width)!important;max-width:var(--x-maxWidth,100%)!important}
+.jenkins-playwright-note [style*="--x-flex"]{flex:var(--x-flex)!important}
+.jenkins-playwright-note [data-d-component=image]{width:100%!important;max-width:100%!important}
+.jenkins-playwright-note img{width:100%!important;max-width:100%!important;height:auto!important;object-fit:contain}
+.jenkins-playwright-note pre{white-space:pre!important;overflow-x:auto!important;max-width:100%!important}
+.jenkins-playwright-note pre *{white-space:pre!important}

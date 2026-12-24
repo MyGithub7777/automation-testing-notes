@@ -12,7 +12,8 @@ window.DOC_SITE = {
     { id: 'bdd-framework', title: 'BDD Framework' },
   ],
   pages: [
-    { title: 'Git & GitHub – Practical Workflow Notes', url: '/ci-cd/git-github-practical-workflow/', subject: 'ci-cd', order: 3 },
+    { title: 'Create a Jenkins Job for Playwright Automation', url: '/ci-cd/jenkins-playwright-automation/', subject: 'ci-cd', order: 3 },
+    { title: 'Git & GitHub – Practical Workflow Notes', url: '/ci-cd/git-github-practical-workflow/', subject: 'ci-cd', order: 4 },
     { title: 'AI Foundations for QA — Generative AI (GenAI)', url: '/ai/generative-ai-foundations/', subject: 'ai', order: 1 },
     { title: 'Jenkins – Complete notes from beginner to practical', url: '/ci-cd/jenkins-complete-notes/', subject: 'ci-cd', order: 2 },
     { title: 'CI/CD – Complete beginner’s guide', url: '/ci-cd/complete-beginners-guide/', subject: 'ci-cd', order: 1 },

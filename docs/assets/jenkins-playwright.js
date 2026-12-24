@@ -1,0 +1,1 @@
+document.querySelectorAll('.jenkins-playwright-note pre').forEach(pre=>{let box=pre.parentElement;while(box&&!box.querySelector('button'))box=box.parentElement;const b=box?.querySelector('button');if(b)b.addEventListener('click',()=>navigator.clipboard.writeText(pre.textContent));});
