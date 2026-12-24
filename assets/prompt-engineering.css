@@ -66,3 +66,9 @@
 .prompt-note .pe-announcement:empty{display:none}
 @media(max-width:600px){.prompt-note .pe-demo{padding:12px}.prompt-note .pe-output pre{font-size:13px}}
 .prompt-note [aria-hidden="true"][style*="left: 0px"]:empty{display:none!important}
+
+/* Restore source design tokens and native controls inside imported teaching notes. */
+.prompt-note{--color-border:#0d0d0d1a;--color-text:#0d0d0d;--color-text-primary:#0d0d0d;--color-text-prose:#0d0d0d;--color-text-emphasis:#0d0d0d;--color-text-secondary:#5d5d5d;--color-surface-elevated:#fff;--color-surface-secondary:#f3f3f3;--color-surface:#fff;--dil-radius-xs:4px;--dil-radius-sm:6px;--dil-radius-md:8px;--dil-radius-lg:12px;--dil-radius-xl:16px;--dil-radius-full:9999px}
+.prompt-note .pe-demo input[type=checkbox]{appearance:auto!important;-webkit-appearance:checkbox!important;display:inline-block!important;width:20px!important;height:20px!important;min-width:20px;vertical-align:middle;margin:0 8px 0 0;accent-color:#2563eb}
+.prompt-note .pe-demo input[type=range]{appearance:auto!important;-webkit-appearance:auto!important;width:100%!important;height:28px!important;min-height:28px;padding:0!important;border:0!important;background:transparent!important;accent-color:#2563eb}
+.prompt-note .pe-demo>label:has(input[type=checkbox]){display:flex;align-items:center;gap:8px;min-height:32px;cursor:pointer}
