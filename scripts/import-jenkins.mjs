@@ -19,6 +19,11 @@ content = content.replace(/<(h[123])\b([^>]*)>/g, (_,tag,attrs)=>`<${tag}${attrs
 content = content.replaceAll('/cdn/assets/sprites-core-37e39bb5.svg', '/images/ems-sprites.svg');
 let code=0; content=content.replaceAll('id="code-block-viewer"',()=>`id="jenkins-code-${++code}"`);
 content = content.replace('<use href="#lightweight-conversation-copy-compact"></use>', '<path d="M8 4h12v14H8zM4 8v14h12" fill="none" stroke="currentColor" stroke-width="1.5"></path>');
+const removedHeadings=[...content.matchAll(/<h[123]\b[^>]*>[\s\S]*?<\/h[123]>/g)];
+const sectionStart=n=>removedHeadings.find(m=>m[0].replace(/<[^>]+>/g,'').startsWith(n+'. '))?.index;
+const removeStart=sectionStart(12),removeEnd=sectionStart(17);
+if(removeStart===undefined||removeEnd<=removeStart)throw Error('Missing sections 12–16');
+content=content.slice(0,removeStart)+content.slice(removeEnd);
 const rules=source.styles.map((s,i)=>{
   s=s.replace(/grid-template-columns:((?:[\d.]+px\s*)+)(;|$)/g,(_,tracks,end)=>`grid-template-columns:repeat(${tracks.trim().split(/\s+/).length},minmax(0,1fr))${end}`);
   s=s.replace(/margin:([^;]*)/g,(_,v)=>'margin:'+v.replace(/-[\d.]+px/g,'0px'));
