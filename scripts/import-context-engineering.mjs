@@ -7,13 +7,27 @@ const rules = [];
 let heading = 0;
 function compile(capture, prefix, isMain = false) {
   let index = 0;
-  const html = capture.html.replace(/<!--[^]*?-->/g, '').replace(/<([a-z][\w:-]*)\b([^>]*?)(\/?)>/gi, (tag, name, attrs, close) => {
+  const sourceHtml = capture.html.replace(/<!--[^]*?-->/g, '');
+  const comparisonStart = isMain ? sourceHtml.indexOf('<div', sourceHtml.indexOf('What changed?')) : -1;
+  const comparisonEnd = isMain ? sourceHtml.indexOf('Prompt Engineering and Context Engineering are not replacements') : -1;
+  const html = sourceHtml.replace(/<([a-z][\w:-]*)\b([^>]*?)(\/?)>/gi, (tag, name, attrs, close, offset) => {
     const n = index++;
     const style = capture.styles[n];
     if (!style) throw new Error(`Missing style ${prefix}-${n}`);
     const filtered = style.filter(([p]) => p !== 'grid-template-columns');
     const grid = style.find(([p]) => p === 'grid-template-columns')?.[1];
     if (grid && grid !== 'none') filtered.push(['grid-template-columns', `repeat(${grid.trim().split(/\s+/).length},minmax(0,1fr))`]);
+    // Preserve the comparison's authored percentages and bar heights, rather
+    // than allowing the colored segments to shrink to their label widths.
+    if (isMain && offset >= comparisonStart && offset < comparisonEnd) {
+      const inline = attrs.match(/\sstyle="([^"]*)"/)?.[1] || '';
+      for (const property of ['width','height']) {
+        const value = inline.match(new RegExp(`(?:^|;)\\s*${property}:\\s*([^;]+)`))?.[1];
+        if (value) filtered.push([property,value]);
+      }
+      if (offset === comparisonStart) attrs += ' data-context-comparison=""';
+      if (attrs.includes('data-d-has-height')) attrs += ' data-context-bar=""';
+    }
     rules.push(`.context-note .${prefix}-${n},.context-note.${prefix}-${n}{${filtered.map(([p,v]) => `${p}:${v}`).join(';')}}`);
     attrs = attrs.replace(/\sclass="[^"]*"/g, '').replace(/\sstyle="[^"]*"/g, '');
     if (isMain && /^h[1-3]$/.test(name)) attrs = attrs.replace(/\sid="[^"]*"/g, '') + ` id="${heading++ === 0 ? '_top' : `context-heading-${heading}`}"`;
