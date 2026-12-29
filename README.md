@@ -81,6 +81,10 @@ The **AI** navigation section includes the complete shared **AI Foundations for 
 
 Presentation and classroom controls are isolated in `assets/genai.css` and `assets/genai.js`. `scripts/import-genai.mjs` imports the retained capture; review manual edits before rerunning it. The page is registered for navigation and search, linked from the homepage, and included in `npm run build:pages`.
 
+## Context Engineering
+
+The first **Context Engineering** note is **Part 1 – Fundamentals & Context Management** at `context-engineering/fundamentals-and-context-management/index.html`. The full source capture is retained in `reference/context-engineering-capture.json`. Regenerate it with `node scripts/import-context-engineering.mjs`, then run `npm run build:pages`.
+
 ## Update the GitHub Pages website
 
 After editing the HTML, CSS, or JavaScript, run `npm run build:pages`. This prepares the `docs/` publishing folder with repository-relative asset and navigation paths. Commit and push both the source edits and updated `docs/` to `main`. GitHub Pages automatically publishes `main` → `/docs`. Local development remains `npm start` on port 5181. No frontend framework or package installation is needed. Do not edit generated files in `docs/` directly.

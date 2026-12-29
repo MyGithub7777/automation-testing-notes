@@ -3,6 +3,7 @@ window.DOC_SITE = {
   title: 'Automation Testing',
   subjects: [
     { id: 'prompt-engineering', title: 'Prompt Engineering' },
+    { id: 'context-engineering', title: 'Context Engineering' },
     { id: 'ai', title: 'AI' },
     { id: 'ci-cd', title: 'CI/CD' },
     { id: 'employee-management-system', title: 'Employee Management System' },
@@ -13,6 +14,7 @@ window.DOC_SITE = {
     { id: 'bdd-framework', title: 'BDD Framework' },
   ],
   pages: [
+    { title: 'Part 1 – Fundamentals & Context Management', url: '/context-engineering/fundamentals-and-context-management/', subject: 'context-engineering', order: 1 },
     {"title":"Foundations and Course Roadmap","url":"/prompt-engineering/foundations-and-roadmap/","subject":"prompt-engineering","order":1},
     {"title":"Types of Prompting Techniques","url":"/prompt-engineering/prompting-techniques/","subject":"prompt-engineering","order":2},
     {"title":"System Prompts, Frameworks and Prompt Chaining","url":"/prompt-engineering/system-prompts-frameworks-and-chaining/","subject":"prompt-engineering","order":3},
