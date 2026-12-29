@@ -85,6 +85,8 @@ Presentation and classroom controls are isolated in `assets/genai.css` and `asse
 
 The first **Context Engineering** note is **Part 1 – Fundamentals & Context Management** at `context-engineering/fundamentals-and-context-management/index.html`. The full source capture is retained in `reference/context-engineering-capture.json`. Regenerate it with `node scripts/import-context-engineering.mjs`, then run `npm run build:pages`.
 
+Context Engineering **Part 2 – Retrieval & Integrations** is at `context-engineering/retrieval-and-integrations/index.html`. Its original content, images, presentation, search rules, checklist and quiz states are preserved in `reference/context-retrieval-capture.json`. Regenerate it with `node scripts/import-context-retrieval.mjs`, then run `npm run build:pages`. Interaction handlers are in `assets/context-retrieval.js`.
+
 ## Update the GitHub Pages website
 
 After editing the HTML, CSS, or JavaScript, run `npm run build:pages`. This prepares the `docs/` publishing folder with repository-relative asset and navigation paths. Commit and push both the source edits and updated `docs/` to `main`. GitHub Pages automatically publishes `main` → `/docs`. Local development remains `npm start` on port 5181. No frontend framework or package installation is needed. Do not edit generated files in `docs/` directly.

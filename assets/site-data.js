@@ -14,6 +14,7 @@ window.DOC_SITE = {
     { id: 'bdd-framework', title: 'BDD Framework' },
   ],
   pages: [
+    { title: 'Part 2 – Retrieval & Integrations', url: '/context-engineering/retrieval-and-integrations/', subject: 'context-engineering', order: 2 },
     { title: 'Part 1 – Fundamentals & Context Management', url: '/context-engineering/fundamentals-and-context-management/', subject: 'context-engineering', order: 1 },
     {"title":"Foundations and Course Roadmap","url":"/prompt-engineering/foundations-and-roadmap/","subject":"prompt-engineering","order":1},
     {"title":"Types of Prompting Techniques","url":"/prompt-engineering/prompting-techniques/","subject":"prompt-engineering","order":2},
