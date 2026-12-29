@@ -1,0 +1,24 @@
+/* Table layout shared only by the two Context Engineering lessons. */
+:is(.context-note.context-note,.retrieval-note.retrieval-note) [data-d-component=table]{
+  width:100%;max-width:100%;margin-inline:0;min-width:0;
+}
+:is(.context-note.context-note,.retrieval-note.retrieval-note) [data-d-table-viewport]{
+  display:block;width:100%;max-width:100%;min-width:0;
+  padding:0;margin-inline:0;box-sizing:border-box;
+}
+:is(.context-note.context-note,.retrieval-note.retrieval-note) :is(.context-table-scroll,.retrieval-table-scroll){
+  display:block;width:100%;max-width:100%;min-width:0;
+  overflow-x:auto;overscroll-behavior-x:contain;
+}
+:is(.context-note.context-note,.retrieval-note.retrieval-note) table{
+  width:100%;min-width:20rem;max-width:none;margin:0;
+  table-layout:auto;border-collapse:collapse;
+}
+:is(.context-note,.retrieval-note) table:has(tr:first-child>:nth-child(3)){min-width:32rem}
+:is(.context-note,.retrieval-note) table:has(tr:first-child>:nth-child(4)){min-width:44rem}
+:is(.context-note.context-note,.retrieval-note.retrieval-note) :is(th,td){
+  padding:10px 12px;vertical-align:top;text-align:left;
+  white-space:normal;overflow-wrap:break-word;
+}
+:is(.context-note.context-note,.retrieval-note.retrieval-note) tr>:first-child{padding-inline-start:0}
+:is(.context-note.context-note,.retrieval-note.retrieval-note) tr>:last-child{padding-inline-end:0}

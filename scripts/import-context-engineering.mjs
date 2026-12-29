@@ -46,6 +46,7 @@ shell = shell.replace(/<title>[^]*?<\/title>/, `<title>${escaped} | Context Engi
   .replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*/g, '$1Phase 3 – Context Engineering. Part 1 – Fundamentals &amp; Context Management.')
   .replace(/(<meta property="og:title" content=")[^"]*/g, `$1${escaped}`)
   .replace('/assets/session-3.css', '/assets/context-engineering.css')
+  .replace('<link rel="stylesheet" href="/assets/context-engineering.css">', '<link rel="stylesheet" href="/assets/context-engineering.css">\n    <link rel="stylesheet" href="/assets/context-tables.css">')
   .replace('/assets/session-3.js', '/assets/context-engineering.js')
   .replace(/\s*<link rel="stylesheet" href="\/assets\/session-1.css">/, '')
   .replace(/\s*<script defer="" src="\/assets\/session.js"><\/script>/, '')
